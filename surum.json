@@ -1,7 +1,7 @@
 {
-  "surum": "3.8.4",
-  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.8.4/GunluEntegrasyon_Setup_3.8.4.exe",
-  "sha256": "44ddca4dd0f2293568dd9a3804da7e8869ea2c74c9c2edef1a52cdaed101a1d7",
-  "notlar": "E-Defter Gönderim Öncesi Hesap Denetimi modülü eklendi (4 dönem mizan/muavin ile 191, 391, 360, 361, 335, 108, 309, 590/591, 131/331, kasa/banka eksi günler ve yevmiye kontrolü); e-Arşiv belge çekiminde iptal/itiraz sorgulaması bekleme iyileştirildi.",
-  "imza": "BontyLANRSvrBQcXG23cPiOU6ZlpPhbuCMwtb3WgvK-tlhdg495qAMyo8xptUEbvVKzmRzJygZA_tZY6JZWJBA"
+  "surum": "3.8.5",
+  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.8.5/GunluEntegrasyon_Setup_3.8.5.exe",
+  "sha256": "df073e9635eb51c61f3bc82480e9b2839f6e3ef3881234c1c8d02cd538f393ff",
+  "notlar": "E-Defter Kontrol ekranına tamamlanan hesap denetimlerinin program içi toplu rapor paneli eklendi (Luca bağlantısı gerekmeden dönem bazlı 11 kontrol matrisi, filtreleme, satır içi SMMM bulgu detayı ve toplu Excel dışa aktarma).",
+  "imza": "nJIq_UVNCIQFH1QAaYxSscFz5lQpwjUW3HiY8d7Mer1OX8r-Lp_nyX2ot1Ecc80oETcM02JOMnBSm7xfe2AwCw"
 }
