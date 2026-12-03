@@ -1,7 +1,7 @@
 {
-  "surum": "3.8.6",
-  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.8.6/GunluEntegrasyon_Setup_3.8.6.exe",
-  "sha256": "a0bf7beffa4123760a4148b54a362e3b44b5683946b0591bf281c66e54a6e0e2",
-  "notlar": "E-Defter Rapor Sorgulama ekranına firma bazlı kalıcı Aylık / 3 Aylık dönem seçimi, Ocak–Aralık durum tablosu (✓ Verildi / ! Verildi / Verilmedi), resmî GİB süre uzatmaları (VUK Sirküleri) ile dini bayram kaydırmaları ve Mükellef Kartı Gelir/Kurumlar Vergisi (şahıs/şirket) ayrımı eklendi.",
-  "imza": "3aqWYSUQEk-MRfFW4D0sumOCAWyL4wqG7aQ0nINsdjL9HPNq5T30O0bSxDlydlbuplTVc6OxNnKhKHM-no1kAQ"
+  "surum": "3.8.7",
+  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.8.7/GunluEntegrasyon_Setup_3.8.7.exe",
+  "sha256": "7b6d60f4df8bc51c8392b56714efcbe04b7b6fadd3cb37bdc47d34d96a4c248f",
+  "notlar": "Alternatif Fatura İşleme ekranına tüm belge türleri (e-Arşiv Alış, e-SMM, UTTS, Fiş) desteği ile dönem sabitleme eklendi; Fatura İşleme tablosuna Vergi No sütunu ve düzenleme desteği getirildi; entegratör e-Fatura sorguları tek sorguya indirildi, GİB ZIP indirme beklemesi düzeltildi ve tam iş akışında PDF dönüşümü ile boş belge uyarılarında beklemeden hızlı geçiş sağlandı.",
+  "imza": "YV4RfbhBmQakRSwyQcZFLhncY-HgHzDwabkk2ct9iE0dezZTUpBCnn61iaRm5vaBcIEpf-_YMbZoucOhIDoMAA"
 }
