@@ -1,7 +1,7 @@
 {
-  "surum": "3.8.8",
-  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.8.8/GunluEntegrasyon_Setup_3.8.8.exe",
-  "sha256": "bb94578cdb1aa88e99f3cd50b77e9b409fd4a5e3888385f4dbc66ba8a99ee2b0",
-  "notlar": "Fatura sorgulamada (GİB / İşnet / TÜRMOB) 'İşlem Takip' penceresi açılış/kapanış takibi eklendi (bitiş yazısı kaldırılan ekranlarda takılmadan otomatik indirmeye geçer); sorgu sürerken arka plandaki eski 'Fatura bulunamadı' uyarısıyla erken çıkma önlendi; UTTS binek %70 kısıtlamasında toplam tutar ve İndirilecek KDV hesaplaması ile Alternatif Fatura birleştirilmiş satır kural öğrenimi iyileştirildi.",
-  "imza": "eVms7cRR-DfeCdqde1pbtfbt4yT0t5vqLmKrUwQHmxjbY7bhDhx6WYj1aAqwqhEIXF0YeobAw_htf9GYeIHvDg"
+  "surum": "3.8.9",
+  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.8.9/GunluEntegrasyon_Setup_3.8.9.exe",
+  "sha256": "499522db0e04f9010804674a17a23199262b14e95a4a2babdc454d2c3c7d91f8",
+  "notlar": "E-defter fiş numaralandırma ve Tam iş akışı fatura indirme düzeltmesi",
+  "imza": "OgWC-DMFFFp8XJ3SPo0_e0ze3jadP7WQoriDlVrvN7zm5Mblv46f4H6R3eOM2igZPxBlfRsPwhSqPj85HjJTDw"
 }
