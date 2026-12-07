@@ -1,7 +1,7 @@
 {
-  "surum": "3.8.9",
-  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.8.9/GunluEntegrasyon_Setup_3.8.9.exe",
-  "sha256": "499522db0e04f9010804674a17a23199262b14e95a4a2babdc454d2c3c7d91f8",
-  "notlar": "E-defter fiş numaralandırma ve Tam iş akışı fatura indirme düzeltmesi",
-  "imza": "OgWC-DMFFFp8XJ3SPo0_e0ze3jadP7WQoriDlVrvN7zm5Mblv46f4H6R3eOM2igZPxBlfRsPwhSqPj85HjJTDw"
+  "surum": "3.9.0",
+  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.0/GunluEntegrasyon_Setup_3.9.0.exe",
+  "sha256": "6689ef39297c07d79ebac796cd7b3b592481dac7fb02cb9f02139e050a33b3c9",
+  "notlar": "KDV Kontrol Merkezi eklendi; Alternatif Fatura İşleme'de Alış/Satış/Tümü kapsam seçimi, İşletme Defteri Gider-Gelir tam Luca uyumu (stopaj, tevkifat, KDV tabloları, Luca'da Doldur, canlı hesap makinesi), zengin kalem okuma, isteğe bağlı Cari Adı açıklaması ve KDV/fatura tipine duyarlı kural hafızası geliştirildi; OCR motoru ve belge yükleme hızlandırıldı.",
+  "imza": "0O4tNkHlQZxzC5CAtqOURiZZ61kAV0fUB5MhPO2Xp8ouhVa5odackvbY6_INtKZ1dYEu30rNrAuXnMjE0LDCDA"
 }
