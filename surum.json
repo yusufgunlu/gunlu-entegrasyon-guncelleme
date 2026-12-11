@@ -1,7 +1,7 @@
 {
-  "surum": "3.9.1",
-  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.1/GunluEntegrasyon_Setup_3.9.1.exe",
-  "sha256": "c238e9c6102eb6d10750b06c70f5ab6414e6506fbd4689f8e4ff80404d9ee33c",
-  "notlar": "GİB Özelge Havuzu (isteğe bağlı yerel SQLite FTS5 arşivi, renkli filtreler ve anlık arama) eklendi; Alternatif Fatura'da birleşen kalem açıklamaları alt alta PDF adlarıyla gösterildi ve tam ekranda Kısayollar penceresi düzeltildi.",
-  "imza": "cQSkAqQJ5a8fBhtR5yXxQ7evmrJ-1g9wULxpymjAf6K4kW6FvsYEfROtS870MUEBnJxmicouy_vkHbSuc1CmBw"
+  "surum": "3.9.2",
+  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.2/GunluEntegrasyon_Setup_3.9.2.exe",
+  "sha256": "ae8e225531e58be8f148af7cb2fb98eb1451140fa5046b6ce57735ce10812134",
+  "notlar": "Muhasebe > Hesaplamalar modülü (Kira Stopajı, Demirbaş Satışı/Yenileme Fonu, İnşaat Hakediş hesaplama ve yevmiye/Excel) eklendi; fatura HTML/PDF belgelerine belge durumu damgalama, Alternatif Fatura ve KDV Kontrol iyileştirmeleri yapıldı.",
+  "imza": "Az9l_kJzpIYWYxQnCaVcP0_MasYuQOLxXy0u7BfSEuGF4VdwhAHWPOIrZlf67NVdyj6TOgzX9uk1iTj6JRKlCQ"
 }
