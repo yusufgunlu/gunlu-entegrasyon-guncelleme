@@ -1,7 +1,7 @@
 {
-  "surum": "3.9.2",
-  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.2/GunluEntegrasyon_Setup_3.9.2.exe",
-  "sha256": "ae8e225531e58be8f148af7cb2fb98eb1451140fa5046b6ce57735ce10812134",
-  "notlar": "Muhasebe > Hesaplamalar modülü (Kira Stopajı, Demirbaş Satışı/Yenileme Fonu, İnşaat Hakediş hesaplama ve yevmiye/Excel) eklendi; fatura HTML/PDF belgelerine belge durumu damgalama, Alternatif Fatura ve KDV Kontrol iyileştirmeleri yapıldı.",
-  "imza": "Az9l_kJzpIYWYxQnCaVcP0_MasYuQOLxXy0u7BfSEuGF4VdwhAHWPOIrZlf67NVdyj6TOgzX9uk1iTj6JRKlCQ"
+  "surum": "3.9.3",
+  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.3/GunluEntegrasyon_Setup_3.9.3.exe",
+  "sha256": "5ba52d024c81570069f7515a3f565c36e22942771fb1e39430f5c1f58af42941",
+  "notlar": "Çek Portföy Yönetimi modülü eklendi; Denetim menüsü altında Kuruş Farkı & Cari Kapatma raporu ve canlı Luca mahsup fişi kesme, Fatura İşleme muhasebeleştirme modu, Özelge Havuzu geliştirmeleri ve arayüz pastel renklendirme iyileştirmeleri yapıldı.",
+  "imza": "g2WDxZTszHwLKVRbV9TrBbhiA82Nnzj61XNQsQ9IV9roAlwhnKJdoThxItEsxF1XHstXM6g3xkx6t1q2b3xKDQ"
 }
