@@ -1,7 +1,7 @@
 {
-  "surum": "3.9.3",
-  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.3/GunluEntegrasyon_Setup_3.9.3.exe",
-  "sha256": "5ba52d024c81570069f7515a3f565c36e22942771fb1e39430f5c1f58af42941",
-  "notlar": "Çek Portföy Yönetimi modülü eklendi; Denetim menüsü altında Kuruş Farkı & Cari Kapatma raporu ve canlı Luca mahsup fişi kesme, Fatura İşleme muhasebeleştirme modu, Özelge Havuzu geliştirmeleri ve arayüz pastel renklendirme iyileştirmeleri yapıldı.",
-  "imza": "g2WDxZTszHwLKVRbV9TrBbhiA82Nnzj61XNQsQ9IV9roAlwhnKJdoThxItEsxF1XHstXM6g3xkx6t1q2b3xKDQ"
+  "surum": "3.9.4",
+  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.4/GunluEntegrasyon_Setup_3.9.4.exe",
+  "sha256": "38ed1cbaebcc8a13869d9e692595936a3ad076ee5ed2d724cacdbfc2a9b51f32",
+  "notlar": "Günlü Entegrasyon Mobil Uygulama (Android), Google Drive yedekleme, otomatik belge sınıflandırma, kategorili belgeler ve toplu evrak gönderimi eklendi; Defter Haddi hesaplama modülü, Çek Portföy akıllı hesap planı eşleştirmesi, KDV kontrol ve Luca iyileştirmeleri yapıldı.",
+  "imza": "4kXk33ce8ov_7jAsgZGtnEX0fX8gsv_y0Y9FLKsLfaz4nf92OYSWQ3EmxmFsR6Sfaj5ntCs4Mebfz2SnZ1LgDA"
 }
