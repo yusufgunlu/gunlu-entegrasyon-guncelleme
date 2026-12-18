@@ -1,7 +1,7 @@
 {
-  "surum": "3.9.5",
-  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.5/GunluEntegrasyon_Setup_3.9.5.exe",
-  "sha256": "9fab872f10fadf20d6be67d7170502988983f5a2c2b5a83fe33c77a531f210de",
-  "notlar": "Luca genel hızlandırma paketi (hesap planı, mizan, muavin, personel bordro/ÜHP/İş-Kur, işletme gelir-gider, E-Defter ve özet miktar raporlarında arka plan doğrudan indirme, hızlı menü geçişi ve paralel ZIP/OCR okuma); GİB e-Arşiv iptal/itiraz sorgusunda 300 sn bekleme düzeltmesi; İndirilecek KDV listesi ürün adı ve unvan kısaltma ile KDV Kontrol harici fatura desteği.",
-  "imza": "o6uhhIEIZeFkKAodfAiSqohZNu-LxyKPME0o0-q-eAphNgfWqMQ9oK50gtdnPDCyqcbkI4Q-PUF-ZW5IkHbLCw"
+  "surum": "3.9.6",
+  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.6/GunluEntegrasyon_Setup_3.9.6.exe",
+  "sha256": "384e20a7f3ace3f40d551ff6f7deb58ac70719b32571281e4f3f4f5bd3c9c4e5",
+  "notlar": "KDV 2 Beyanname Excel şablon üretimi ve Luca KDV 2 ekranına otomatik yükleme/kaydetme desteği; KDV2 ve E-SMM taramalarında iptal/red faturaların otomatik ayıklanması; KDV Kontrol ve Çek Modülü hızlı muavin indirmede tüm alanların çekilmesi, birleşik açıklamadan evrak no/tarih ayrıştırma ve boş raporda klasik menüye geçiş iyileştirmeleri.",
+  "imza": "QEj3X2WgPFLthaN7TMNkP25qH1Zuj6AauHBPMqi94UjpmGqTIZ3DseB7-ZpR5YMCKbVs43tuvSknWbiTKmBPDw"
 }
