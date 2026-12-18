@@ -1,7 +1,7 @@
 {
-  "surum": "3.9.4",
-  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.4/GunluEntegrasyon_Setup_3.9.4.exe",
-  "sha256": "38ed1cbaebcc8a13869d9e692595936a3ad076ee5ed2d724cacdbfc2a9b51f32",
-  "notlar": "Günlü Entegrasyon Mobil Uygulama (Android), Google Drive yedekleme, otomatik belge sınıflandırma, kategorili belgeler ve toplu evrak gönderimi eklendi; Defter Haddi hesaplama modülü, Çek Portföy akıllı hesap planı eşleştirmesi, KDV kontrol ve Luca iyileştirmeleri yapıldı.",
-  "imza": "4kXk33ce8ov_7jAsgZGtnEX0fX8gsv_y0Y9FLKsLfaz4nf92OYSWQ3EmxmFsR6Sfaj5ntCs4Mebfz2SnZ1LgDA"
+  "surum": "3.9.5",
+  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.5/GunluEntegrasyon_Setup_3.9.5.exe",
+  "sha256": "9fab872f10fadf20d6be67d7170502988983f5a2c2b5a83fe33c77a531f210de",
+  "notlar": "Luca genel hızlandırma paketi (hesap planı, mizan, muavin, personel bordro/ÜHP/İş-Kur, işletme gelir-gider, E-Defter ve özet miktar raporlarında arka plan doğrudan indirme, hızlı menü geçişi ve paralel ZIP/OCR okuma); GİB e-Arşiv iptal/itiraz sorgusunda 300 sn bekleme düzeltmesi; İndirilecek KDV listesi ürün adı ve unvan kısaltma ile KDV Kontrol harici fatura desteği.",
+  "imza": "o6uhhIEIZeFkKAodfAiSqohZNu-LxyKPME0o0-q-eAphNgfWqMQ9oK50gtdnPDCyqcbkI4Q-PUF-ZW5IkHbLCw"
 }
