@@ -1,7 +1,7 @@
 {
-  "surum": "3.9.7",
-  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.7/GunluEntegrasyon_Setup_3.9.7.exe",
-  "sha256": "01223361a357ccad2d6823261e41cde4eb710fff24a37fb5aa2f47f330d4bc52",
-  "notlar": "Çek, Senet & Tahsilat-Tediye bölümü eklendi: Çek Modülü içinde Çeki OCR'dan okuma (ÇK), 121/321 Senet Portföy Yönetimi ve Senet OCR (SN), Tahsilat ve Tediye Makbuzu OCR ile okuma, görsel önizleme ve Luca MK mahsup fişi kesimi.",
-  "imza": "IVKoEaSbDCfCo2DjqnWkBwzTJvEWJUO25dwLQ4tU-r0XH7kn8hWMOQcFflpAVpXyL6qoyyAMVAuISENakXO9BQ"
+  "surum": "3.9.8",
+  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.8/GunluEntegrasyon_Setup_3.9.8.exe",
+  "sha256": "3523d9326d6cd3806dcd3175dc2a7ce9e06a1800afffe0e22fc52816186aef14",
+  "notlar": "Çek Portföyü otomatik fiş açıklaması (7 haneli çek no, banka kısaltmaları, aranabilir hesap seçimi), KDV Kontrol hızlı muavin hesap doğrulama/kuyruk düzeltmesi ve durdurma bayrağı iyileştirmeleri.",
+  "imza": "YKJZRjaLJ6aNValzgwhgi0VW2zs27O9VaSkllZpKrslfaGGtCm5Zhg-KFBZ3ZycpbMnQxSUGoSjy_elRV0ITAg"
 }
