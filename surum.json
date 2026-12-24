@@ -1,7 +1,7 @@
 {
-  "surum": "3.9.8",
-  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.8/GunluEntegrasyon_Setup_3.9.8.exe",
-  "sha256": "3523d9326d6cd3806dcd3175dc2a7ce9e06a1800afffe0e22fc52816186aef14",
-  "notlar": "Çek Portföyü otomatik fiş açıklaması (7 haneli çek no, banka kısaltmaları, aranabilir hesap seçimi), KDV Kontrol hızlı muavin hesap doğrulama/kuyruk düzeltmesi ve durdurma bayrağı iyileştirmeleri.",
-  "imza": "YKJZRjaLJ6aNValzgwhgi0VW2zs27O9VaSkllZpKrslfaGGtCm5Zhg-KFBZ3ZycpbMnQxSUGoSjy_elRV0ITAg"
+  "surum": "3.9.9",
+  "indirme": "https://github.com/yusufgunlu/gunlu-entegrasyon-guncelleme/releases/download/v3.9.9/GunluEntegrasyon_Setup_3.9.9.exe",
+  "sha256": "c5f702f30697d8b9075104cac752c12c8e7a99a5f7d024e2ffbd1aeb8aa325e7",
+  "notlar": "Çek, Senet ve Tahsilat-Tediye alt menüleri ile çok satırlı Çek/Senet bordro modülleri (Giriş, Çıkış MÇ/FÇ ve MS/FS, İade Giriş/Çıkış, Tahsil/Teminat, otomatik hesap kırılımı ve banka/cari pencereleri) eklendi; İşletme Defteri (HAR), KDV Kontrol ve kısmi tevkifat iyileştirmeleri yapıldı.",
+  "imza": "Z-3EJCFQLrLdNaHUnNGwTw1SZYFs8Zg8l220_ArWz35-5DPiC9aGlxi7ETGtyjA6UO7BelLZ4n2jK_vnAKV8Bg"
 }
